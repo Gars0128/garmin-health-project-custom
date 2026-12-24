@@ -1,0 +1,6 @@
+<fonts>
+    <font id="caption" filename="caption.fnt" antialias="true" />
+    <font id="label" filename="label.fnt" antialias="true" />
+    <font id="value" filename="value.fnt" antialias="true" />
+    <font id="hero" filename="hero.fnt" antialias="true" />
+</fonts>

@@ -1,0 +1,7 @@
+<resources>
+    <string id="AppName">Jarvis Health</string>
+    <string id="Loading">Собираю и отправляю…</string>
+    <string id="Offline">Нет сети · кэш</string>
+    <string id="TapRefresh">Нажми: разбор в Telegram</string>
+    <string id="Error">Ошибка связи</string>
+</resources>

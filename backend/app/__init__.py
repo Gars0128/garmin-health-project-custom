@@ -1,0 +1,1 @@
+"""Jarvis Garmin coach backend — thin API for the Venu 2 widget."""

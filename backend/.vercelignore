@@ -1,0 +1,8 @@
+.venv
+.env
+tests
+tools
+__pycache__
+*.bat
+.env*
+.vercel

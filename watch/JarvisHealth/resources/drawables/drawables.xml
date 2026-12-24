@@ -1,0 +1,13 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+    <bitmap id="body_good" filename="body_good.png" packingFormat="png" dithering="none" />
+    <bitmap id="body_ok" filename="body_ok.png" packingFormat="png" dithering="none" />
+    <bitmap id="body_low" filename="body_low.png" packingFormat="png" dithering="none" />
+    <bitmap id="body_dim" filename="body_dim.png" packingFormat="png" dithering="none" />
+    <bitmap id="heart_good" filename="heart_good.png" packingFormat="png" dithering="none" />
+    <bitmap id="heart_ok" filename="heart_ok.png" packingFormat="png" dithering="none" />
+    <bitmap id="heart_low" filename="heart_low.png" packingFormat="png" dithering="none" />
+    <bitmap id="brain_good" filename="brain_good.png" packingFormat="png" dithering="none" />
+    <bitmap id="brain_ok" filename="brain_ok.png" packingFormat="png" dithering="none" />
+    <bitmap id="brain_low" filename="brain_low.png" packingFormat="png" dithering="none" />
+</drawables>

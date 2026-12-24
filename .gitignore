@@ -1,0 +1,25 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+backend/.env
+*.log
+.idea/
+.vscode/
+bin/
+out/
+export/
+# Garmin developer key — never commit
+developer_key
+*.der
+*.pem
+# личные данные о здоровье и состояние бота
+data/
+*.csv.tmp
+# токен часов к Jarvis API
+watch/JarvisHealth/source/Secrets.mc
+.env.*
+!.env.example
+.vercel/
